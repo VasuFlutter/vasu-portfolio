@@ -681,7 +681,7 @@ function App() {
           </a>
 
           <a
-            href="https://github.com/VASUTATAPUDI"
+            href="https://github.com/VasuFlutter"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
