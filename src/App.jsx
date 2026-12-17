@@ -150,8 +150,8 @@ function App() {
 
             <a
               className="button-secondary"
-              href="/Vasu-Tatapudi-Resume.pdf"
-              download="Vasu-Tatapudi-Resume.pdf"
+              href="/Vasu_Tatapudi_Flutter_Resume.pdf"
+              download="Vasu_Tatapudi_Flutter_Resume.pdf"
             >
               Download Resume <ArrowDownRight size={17} />
             </a>
